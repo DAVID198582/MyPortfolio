@@ -9,7 +9,7 @@ const projects = [
       "A professional real estate website for a property solutions company, designed to showcase listings and services in a clean, modern layout.",
     status: ["Live", "Client"],
     tech: ["React", "TailwindCSS", "Python(Django)"],
-    image: "/public/johps.png",
+    image: "johps.png",
     href: "https://johps.com",
   },
   {
@@ -20,7 +20,7 @@ const projects = [
       "A cryptocurrency dashboard that displays real-time coin data, market trends, and detailed information for individual cryptocurrencies.",
     status: ["Live", "Personal"],
     tech: ["React", "API", "Tailwind CSS"],
-    image: "/public/crypto-dash.png",
+    image: "crypto-dash.png",
     href: "https://crypto-dash-pearl-omega.vercel.app/",
   },
   {
@@ -31,7 +31,7 @@ const projects = [
       "A modern movie and TV show discovery app. Browse now playing titles, popular movies, search content, and view ratings powered by the TMDB API.",
     status: ["Live", "Personal"],
     tech: ["JavaScript", "TMDB API", "CSS"],
-    image: "/public/flixx.png",
+    image: "flixx.png",
     href: "https://flix-movie-app-by-david.netlify.app/",
   },
   {
@@ -42,7 +42,7 @@ const projects = [
       "A lightweight app that fetches and displays random Chuck Norris jokes from an external API with a simple one-click refresh.",
     status: ["Live", "Personal"],
     tech: ["JavaScript", "API", "CSS"],
-    image: "/public/chuck-norris.png",
+    image: "chuck-norris.png",
     href: "https://chuck-norris-jokes-by-david.netlify.app/",
   },
 ];
